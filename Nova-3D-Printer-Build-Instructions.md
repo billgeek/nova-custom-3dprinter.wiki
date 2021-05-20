@@ -1,5 +1,3 @@
-# Nova Custom 3D Printer Build Instructions
-
 There are three main categories to the build instructions, each with a set of steps to complete: Drilling and Tapping, Assembly and Electronics.
 
 Follow each of the links below for a complete assembly:
