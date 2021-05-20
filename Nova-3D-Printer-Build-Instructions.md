@@ -4,7 +4,7 @@ Follow each of the links below for a complete assembly:
 
 ## Drilling and Tapping
 
-Find the drilling and tapping instructions here: https://github.com/billgeek/nova-custom-3dprinter/blob/main/Build%20Instructions/01%20DRILLING_AND_TAPPING.md
+Find the drilling and tapping instructions here: https://github.com/billgeek/nova-custom-3dprinter/wiki/Drilling-and-Tapping
 
 ## Assembly
 
